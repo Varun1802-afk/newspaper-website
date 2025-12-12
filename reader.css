@@ -1,0 +1,114 @@
+:root {
+    --ink-black: #04151fff;
+    --dark-slate-grey: #183a37ff;
+    --wheat: #efd6acff;
+    --burnt-orange: #c44900ff;
+    --midnight-violet: #432534ff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: var(--wheat);
+    color: var(--ink-black);
+    overflow-x: hidden;
+}
+
+header {
+    background: var(--dark-slate-grey);
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+nav{
+    /* background-color: yellow; */
+    width:50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    width: 70px;
+    text-align: center;
+}
+nav a:hover{
+    border-bottom: 2px solid black;
+}
+.hero {
+    height: 200px;
+    background: var(--midnight-violet);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+
+.topics {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+.topics button {
+    padding: 10px 15px;
+    border: 2px solid var(--ink-black);
+    background: white;
+    border-radius: 4px;
+    color: var(--ink-black);
+}
+
+.feed {
+    padding: 20px;
+}
+
+article {
+    background: white;
+    display: flex;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-left: 4px solid var(--burnt-orange);
+    border-radius: 4px;
+}
+
+.thumb {
+    width: 80px;
+    height: 60px;
+    background: var(--dark-slate-grey);
+    margin-right: 10px;
+}
+.result{
+    background-color: var(--dark-slate-grey);
+    width: 100vw;
+    height: 700vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+.news{
+    background-color: var(--wheat);
+    width: 90vw;
+    border-radius: 10px;
+    /* display: flex;
+    align-items: center;
+    justify-content: space-between; */
+    padding: 20px;
+}
+img{
+    height: 100px;
+    width: 100px;
+    /* position: relative; */
+}
+h1{
+    font-weight: 700;
+}
+p{
+    font-size: 20px;
+    font-weight: 500;
+}

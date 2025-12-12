@@ -1,0 +1,74 @@
+:root {
+    --ink-black: #04151fff;
+    --dark-slate-grey: #183a37ff;
+    --wheat: #efd6acff;
+    --burnt-orange: #c44900ff;
+    --midnight-violet: #432534ff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: var(--wheat);
+    color: var(--ink-black);
+}
+
+header {
+    background: var(--ink-black);
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+nav{
+    /* background-color: yellow; */
+    width:50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    width: 90px;
+    text-align: center;
+}
+nav a:hover{
+    border-bottom: 2px solid wheat;
+}
+
+.banner {
+    background: var(--dark-slate-grey);
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+.box {
+    background: white;
+    padding: 20px;
+    width: 30%;
+    text-align: center;
+    border-radius: 5px;
+    border-left: 5px solid var(--burnt-orange);
+}
+
+.feed {
+    padding: 20px;
+}
+
+.feed article {
+    background: white;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-left: 4px solid var(--dark-slate-grey);
+    border-radius: 4px;
+}

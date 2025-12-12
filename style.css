@@ -1,0 +1,106 @@
+:root{
+    --ink-black: #04151fff;
+    --dark-slate-grey: #183a37ff;
+    --wheat: #efd6acff;
+    --burnt-orange: #c44900ff;
+    --midnight-violet: #432534ff;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    background-color: #04151fff;
+}
+.nav-container{
+    background-color: var(--ink-black);
+    height: 100vh;
+    width: 20vw;
+    position: absolute;
+    transform: translate(-20vw);
+    /* display: none; */
+}
+.content-container{
+    width: 100vw;
+    background-color: var(--dark-slate-grey);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+.sections{
+    width: 20vw;
+    background-color: var(--midnight-violet);
+    height: 100vh;
+}
+.main-heading{
+    font-size: 6rem;
+    color: var(--wheat);
+    font-family: 'Times New Roman', Times, serif;
+}
+.sub-heading{
+    font-size: 2rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;    
+}
+.btn{
+    margin: 10px;
+    font-size: 20px;
+    padding: 10px 15px;
+    color: #fff;
+    border-radius: 8px;
+    border: 2px solid var(--wheat);
+    background-color: transparent;
+    /* transition: all 0.7s; */
+}
+.btn:hover{
+    background-color: var(--wheat);
+    color: black;
+    border: 2px solid transparent;
+}
+#navBtn{
+    position: absolute;
+    left: 95%;
+    top: 4vh;
+    border: none;
+    font-size: 40px;
+    color: var(--wheat);
+    background-color: transparent;
+    transition: all 0.3s;
+}
+#navBtn:hover{
+    color: #1a1a1a;
+}
+.nav-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.nav-list{
+    /* background-color: #fff; */
+    height: 70vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+.items{
+    font-size: 40px;
+    color: var(--wheat);
+    cursor: pointer;
+    /* background-color: white; */
+    width: 80%;
+    text-align: center;
+    border-bottom: 1px solid transparent;
+    padding-bottom: 10px;
+    /* transition: all 0.4s; */
+    font-family: monospace;
+}
+.items:hover{
+    width: 80%;
+    border-bottom: 1px solid white;
+}
